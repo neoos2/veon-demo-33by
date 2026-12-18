@@ -1,0 +1,32 @@
+/* Hallmark · shape: stacked horizontal bands on plinths · genre: editorial · theme: custom · job: hire · idea: "every building stands on a clinker plinth that carries its facts" · vibe: "calm masonry, bronze detail, daylight photographs"
+ * paper: #E4E1DB · accent: #7E5D3A · display: Forum · body: Jost · hero: panorama of Glaizer House above a clinker plinth with H1, facts and one action · nav: clinker bar with anchors, phone and action, full-screen menu on phones · footer: clinker plinth with contacts and socials · imagery: client photos · signature: dark brick plinths under light house photographs
+ * axes: concrete/Forum/bronze · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, motion kept to four quiet effects */
+/* Client design tokens (design/concept.md, veon-concept). */
+:root {
+  --color-bg: #E4E1DB;
+  --color-surface: #F3F1ED;
+  --color-field: #FFFFFF;
+  --color-text: #241C1A;
+  --color-muted: #5C524E;
+  --color-muted-dark: #B3A99F;
+  --color-line: #7D736C;
+  --color-accent: #7E5D3A;
+  --color-accent-light: #C6A274;
+  --color-on-accent: #FFFFFF;
+  --color-clinker: #241C1A;
+  --color-error: #9B2F22;
+  --font-display: "Forum", "Times New Roman", serif;
+  --font-body: "Jost", system-ui, sans-serif;
+  --radius: 0;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur: 700ms;
+  --space: clamp(1.25rem, 0.5rem + 2.4vw, 4rem);
+  --container: 1312px;
+  --header-h: 72px;
+  --gap: 24px;
+  --band: clamp(4rem, 2rem + 7vw, 8.5rem);
+  --fs-h1: clamp(2.1rem, 1.3rem + 3.2vw, 4.25rem);
+  --fs-h2: clamp(2.25rem, 1.6rem + 2.4vw, 2.75rem);
+  --fs-h3: clamp(1.5rem, 1.3rem + .8vw, 1.75rem);
+}
